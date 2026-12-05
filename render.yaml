@@ -1,0 +1,8 @@
+# Un servicio web con el Dockerfile; Render pone PORT y HTTPS
+services:
+  - type: web
+    name: poquer-de-bichos
+    runtime: docker
+    plan: free
+    healthCheckPath: /salud
+    autoDeploy: true
